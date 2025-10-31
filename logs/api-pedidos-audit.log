@@ -1,0 +1,2 @@
+2025-10-31 14:31:29.122 [http-nio-8080-exec-1] INFO  AUDIT - CRUD_OPERATION_START - Class: PedidoService, Method: criarPedido, Args: [PedidoRequestDTO(nomeCliente=Teste Fila FIFO, descricao=Teste de fila corrigido, valor=10.50)], RequestId: d755f2d5
+2025-10-31 14:31:29.258 [http-nio-8080-exec-1] INFO  AUDIT - CRUD_OPERATION_SUCCESS - Class: PedidoService, Method: criarPedido, RequestId: d755f2d5

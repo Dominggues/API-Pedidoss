@@ -1,0 +1,2 @@
+2025-10-31 14:31:29.277 [http-nio-8080-exec-1] INFO  PERFORMANCE - ENDPOINT_PERFORMANCE - Class: PedidoController, Method: criarPedido, ExecutionTime: 199ms, RequestId: d755f2d5
+2025-10-31 14:33:32.295 [http-nio-8080-exec-7] INFO  PERFORMANCE - ENDPOINT_PERFORMANCE - Class: PedidoController, Method: obterStatusDaFila, ExecutionTime: 4ms, RequestId: 232c5b0a
